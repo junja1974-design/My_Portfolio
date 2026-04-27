@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наталья Жунева — Vibe Coder Portfolio</title>
+  <meta
+    name="description"
+    content="Сайт-портфолио Натальи Жуневой: вайб-кодинг, digital-проекты, структура, логика и результат."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand nav-brand" href="#hero" data-section="hero">Наталья Жунева</a>
+      <nav class="main-nav" aria-label="Навигация">
+        <a class="nav-scroll-link" href="#about" data-section="about">Обо мне</a>
+        <a class="nav-scroll-link" href="#services" data-section="services">Что я делаю</a>
+        <a class="nav-scroll-link" href="#approach" data-section="approach">Подход</a>
+        <a class="nav-scroll-link" href="#projects" data-section="projects">Проекты</a>
+        <a class="nav-scroll-link" href="#testimonials" data-section="testimonials">Отзывы</a>
+        <a class="nav-scroll-link" href="#contacts" data-section="contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div class="hero-layout">
+            <div class="hero-content">
+              <div
+                class="glare-hover hero-title-glare"
+                style="--gh-angle: -30deg; --gh-duration: 800ms; --gh-size: 280%; --gh-rgba: rgba(255, 248, 235, 0.22);"
+              >
+                <h1 class="hero-title" aria-live="polite" aria-atomic="true">
+                  <span class="hero-title-line is-typing">
+                    <span class="hero-title-line-inner"></span><span class="hero-type-cursor" aria-hidden="true">|</span>
+                  </span>
+                </h1>
+              </div>
+              <p class="hero-subtitle">
+                Не просто «сверстать страницу», а собрать ощущение, стиль, структуру и логику<br>
+                так, чтобы сайт хотелось смотреть и запоминать.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">Посмотреть проекты</a>
+                <button type="button" class="btn btn-outline js-open-contact-modal">Обсудить задачу</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about">
+      <div class="container section-grid">
+        <div>
+          <p class="eyebrow">Обо мне</p>
+          <h2>Я не просто пишу код — я собираю впечатление</h2>
+        </div>
+        <div class="text-block">
+          <p>Фокус на результат: сайты, которые усиливают вовлечённость, конверсии и доверие — без лишнего шума в подаче и в интерфейсе.</p>
+          <p>Каждый проект я строю с акцентом на то, чтобы пользователь мог интуитивно найти нужную информацию и выполнить действие.</p>
+          <p>На одном из последних проектов мы переработали структуру первого экрана и логику блоков — в итоге пользователи стали быстрее оставлять заявки, а взаимодействие с сайтом стало заметно активнее.</p>
+          <p>Моя задача — сделать проект целым и понятным, так что каждый посетитель вашего сайта захочет остаться и взаимодействовать с ним.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="services">
+      <div class="container">
+        <p class="eyebrow">Услуги</p>
+        <h2>Что я делаю</h2>
+        <p class="services-intro">Помогаю бизнесу и экспертам создавать сайты, которые работают на результат</p>
+        <div class="cards cards-3 stagger-cards">
+          <article class="card service-card">
+            <h3>Лендинги</h3>
+            <p>Продающие страницы, которые приводят клиентов и увеличивают заявки.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Портфолио и личные сайты</h3>
+            <p>Сайты, которые формируют доверие и делают вас заметным среди конкурентов.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Интерфейсы</h3>
+            <p>Удобные и понятные решения, в которых клиенту легко разобраться и купить.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Digital-концепты</h3>
+            <p>Сайты, которые создают эффект “вау” и запоминаются с первого экрана.</p>
+          </article>
+          <article class="card service-card">
+            <h3>AI + Web</h3>
+            <p>Ускоряю разработку и делаю проекты быстрее без потери качества.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Быстрый запуск</h3>
+            <p>Запущу сайт быстро, чтобы вы начали получать клиентов уже сейчас.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="approach">
+      <div class="container">
+        <p class="eyebrow">Мой подход</p>
+        <h2>Как я работаю</h2>
+        <div class="timeline stagger-steps">
+          <article class="step">
+            <span>01</span>
+            <div>
+              <h3>Сначала вайб</h3>
+              <p>Определяю уникальный вайб, который будет отражать стиль бренда и привлечет целевую аудиторию.</p>
+            </div>
+          </article>
+          <article class="step">
+            <span>02</span>
+            <div>
+              <h3>Потом структура</h3>
+              <p>Разрабатываю структуру сайта, продумываю логику навигации, путь пользователя от первой страницы до конечной цели.</p>
+            </div>
+          </article>
+          <article class="step">
+            <span>03</span>
+            <div>
+              <h3>Потом реализация</h3>
+              <p>Собираю сайт, фокусируясь на точности и скорости исполнения, чтобы результат был качественным и быстрым.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <p class="eyebrow">Кейсы</p>
+        <h2>Избранные проекты</h2>
+        <div class="cards cards-2 stagger-cards">
+          <article class="card project-card">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="images/Landing_page.png"
+                alt=""
+                width="800"
+                height="700"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-card__body">
+              <h3>Landing page</h3>
+              <p><strong>Задача:</strong> донести ценность оффера за первые секунды.</p>
+              <p><strong>Решение:</strong> четкая структура, акцентный первый экран и ясный сценарий.</p>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="images/Portfolio_site.png"
+                alt=""
+                width="800"
+                height="700"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-card__body">
+              <h3>Portfolio site</h3>
+              <p><strong>Задача:</strong> показать уровень и стиль специалиста.</p>
+              <p><strong>Решение:</strong> минималистичная подача, фокус на кейсах и типографике.</p>
+            </div>
+          </article>
+          <article class="card project-card project-card--promo">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="images/Promo_page.png"
+                alt=""
+                width="800"
+                height="700"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-card__body">
+              <h3>Promo page</h3>
+              <p><strong>Задача:</strong> быстро презентовать запуск digital-продукта.</p>
+              <p><strong>Решение:</strong> динамичный ритм блоков и точечные CTA в ключевых местах.</p>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="images/Concept_site.png"
+                alt=""
+                width="800"
+                height="700"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-card__body">
+              <h3>Concept site</h3>
+              <p><strong>Задача:</strong> передать ощущение бренда и настроение идеи.</p>
+              <p><strong>Решение:</strong> визуальный акцент на подаче, атмосфере и восприятии.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials-section reveal" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container testimonials-header">
+        <p class="eyebrow">Отзывы</p>
+        <h2 id="testimonials-heading">Что говорят клиенты</h2>
+        <p class="testimonials-lead">Коротко о совместной работе: сроки, вайб и результат.</p>
+      </div>
+      <div class="marquee-viewport" role="region" aria-label="Лента отзывов">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-anna.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Анна К.</h3>
+                  <p class="testimonial-role">Маркетолог</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Сайт получился «живым»: структура ясная, визуал держит внимание. Запуск без хаоса и бесконечных правок.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-dmitry.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Дмитрий С.</h3>
+                  <p class="testimonial-role">Руководитель digital-проекта</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Нужен был сильный первый экран и логика блоков — получили ровно то, что обсуждали. Быстро, по делу, без лишней перегрузки.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-elena.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Елена В.</h3>
+                  <p class="testimonial-role">Эксперт, личный бренд</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Портфолио наконец отражает уровень: читается легко, хочется листать. Ощущение цельного продукта, а не «страницы ради страницы».</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-ilya.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Илья М.</h3>
+                  <p class="testimonial-role">Креативный продюсер</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Вайб попали с первого захода. Подача современная, детали продуманы — клиенты стали чаще писать после запуска.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-anna.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Анна К.</h3>
+                  <p class="testimonial-role">Маркетолог</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Сайт получился «живым»: структура ясная, визуал держит внимание. Запуск без хаоса и бесконечных правок.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-dmitry.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Дмитрий С.</h3>
+                  <p class="testimonial-role">Руководитель digital-проекта</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Нужен был сильный первый экран и логика блоков — получили ровно то, что обсуждали. Быстро, по делу, без лишней перегрузки.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-elena.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Елена В.</h3>
+                  <p class="testimonial-role">Эксперт, личный бренд</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Портфолио наконец отражает уровень: читается легко, хочется листать. Ощущение цельного продукта, а не «страницы ради страницы».</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-ilya.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Илья М.</h3>
+                  <p class="testimonial-role">Креативный продюсер</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Вайб попали с первого захода. Подача современная, детали продуманы — клиенты стали чаще писать после запуска.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-anna.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Анна К.</h3>
+                  <p class="testimonial-role">Маркетолог</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Сайт получился «живым»: структура ясная, визуал держит внимание. Запуск без хаоса и бесконечных правок.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-dmitry.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Дмитрий С.</h3>
+                  <p class="testimonial-role">Руководитель digital-проекта</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Нужен был сильный первый экран и логика блоков — получили ровно то, что обсуждали. Быстро, по делу, без лишней перегрузки.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-elena.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Елена В.</h3>
+                  <p class="testimonial-role">Эксперт, личный бренд</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Портфолио наконец отражает уровень: читается легко, хочется листать. Ощущение цельного продукта, а не «страницы ради страницы».</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <img
+                  class="testimonial-avatar"
+                  src="images/avatar-ilya.jpg"
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                >
+                <div>
+                  <h3 class="testimonial-name">Илья М.</h3>
+                  <p class="testimonial-role">Креативный продюсер</p>
+                </div>
+              </div>
+              <p class="testimonial-text">Вайб попали с первого захода. Подача современная, детали продуманы — клиенты стали чаще писать после запуска.</p>
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="why-me">
+      <div class="container section-grid">
+        <div>
+          <p class="eyebrow">Почему со мной</p>
+          <h2>Почему ко мне идут не просто за кодом</h2>
+        </div>
+        <div class="text-block">
+          <p>Я вижу проект целиком: как он выглядит, как он читается, как он воспринимается, как пользователь в нем двигается.</p>
+          <p>Я соединяю: структуру, логику, скорость реализации.</p>
+          <p>Ко мне приходят не за «строками кода», а за понятным результатом: чтобы сайт поддерживал позиционирование, вёл к заявке или покупке и не стыдно было показать партнёрам.</p>
+          <p>На связи один и тот же человек: от формулировки задачи до финальной страницы — без потери смысла между дизайнером, разработчиком и исполнителем.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="stack">
+      <div class="container">
+        <p class="eyebrow">Стек</p>
+        <h2>Инструменты</h2>
+        <ul class="stack-list">
+          <li>HTML / CSS / JS</li>
+          <li>Cursor</li>
+          <li>ChatGPT</li>
+          <li>Figma</li>
+          <li>Tilda</li>
+        </ul>
+        <p class="stack-note">Главное — не стек, а умение собрать цельный продукт.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="audience">
+      <div class="container">
+        <p class="eyebrow">Для кого</p>
+        <h2>Кому подойдёт моя работа</h2>
+        <div class="chips">
+          <span>Экспертам</span>
+          <span>Креаторам</span>
+          <span>Digital-проектам</span>
+          <span>AI-продуктам</span>
+          <span>Тем, кому нужен сайт с характером</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section manifesto reveal" id="manifesto">
+      <div class="container">
+        <p>Хороший сайт — это не когда «нормально сделано». Это когда у проекта есть ощущение, форма и логика.</p>
+      </div>
+    </section>
+
+    <section class="section cta-section reveal" id="cta">
+      <div class="container">
+        <h2>Если тебе нужен сайт, который выглядит сильно и работает — давай соберём</h2>
+        <p>От идеи до готовой страницы.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary js-open-contact-modal">Написать мне</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog__panel">
+      <div class="contact-dialog__head">
+        <h2 class="contact-dialog__title" id="contact-dialog-title">Связаться со мной</h2>
+        <button type="button" class="contact-dialog__close" data-close-contact-modal aria-label="Закрыть окно">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <p class="contact-dialog__lead">
+        Оставьте контакты — отвечу по вашей задаче и предложу следующий шаг.
+      </p>
+      <form class="contact-dialog__form" id="contact-form" novalidate>
+        <div class="contact-field">
+          <label class="contact-field__label" for="contact-name">Имя</label>
+          <input
+            class="contact-field__input"
+            id="contact-name"
+            name="client_name"
+            type="text"
+            autocomplete="name"
+            placeholder="Как к вам обращаться"
+            required
+          >
+        </div>
+        <div class="contact-field">
+          <label class="contact-field__label" for="contact-email">Электронная почта</label>
+          <input
+            class="contact-field__input"
+            id="contact-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="name@example.com"
+            required
+          >
+        </div>
+        <div class="contact-field">
+          <label class="contact-field__label" for="contact-phone">Номер телефона</label>
+          <input
+            class="contact-field__input"
+            id="contact-phone"
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            placeholder="+7 (___) ___-__-__"
+            required
+          >
+        </div>
+        <div class="contact-consent">
+          <label class="contact-consent__label">
+            <input class="contact-consent__checkbox" type="checkbox" name="consent" value="1" required>
+            <span class="contact-consent__text">
+              Даю согласие на обработку моих персональных данных и принимаю условия
+              <a class="contact-dialog__legal-link" href="documents/politika-konfidencialnosti.html" target="_blank" rel="noopener noreferrer">политики обработки персональных данных</a>
+              и
+              <a class="contact-dialog__legal-link" href="documents/publichnaya-oferta.html" target="_blank" rel="noopener noreferrer">публичной оферты</a>.
+            </span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary contact-dialog__submit">Отправить</button>
+      </form>
+    </div>
+  </dialog>
+
+  <footer class="site-footer reveal" id="contacts">
+    <div class="container">
+      <div class="footer-contacts">
+        <div class="footer-contacts__col">
+          <h2 class="footer-section-title">Контакты</h2>
+          <div class="footer-contacts__icons" role="list">
+          <a
+            class="contact-icon-link"
+            href="https://t.me/Zhunevadesign"
+            target="_blank"
+            rel="noopener noreferrer"
+            role="listitem"
+            aria-label="Написать в Telegram"
+          >
+            <img
+              class="contact-icon-img"
+              src="images/Telegram.png"
+              alt=""
+              width="42"
+              height="42"
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <button
+            type="button"
+            class="contact-icon-link js-open-contact-modal"
+            role="listitem"
+            title="Открыть форму связи"
+            aria-label="Открыть форму связи со мной"
+          >
+            <img
+              class="contact-icon-img"
+              src="images/Email.png"
+              alt=""
+              width="42"
+              height="42"
+              loading="lazy"
+              decoding="async"
+            >
+          </button>
+          <a
+            class="contact-icon-link"
+            href="https://vk.com/junja05"
+            target="_blank"
+            rel="noopener noreferrer"
+            role="listitem"
+            aria-label="Открыть профиль ВКонтакте"
+          >
+            <img
+              class="contact-icon-img"
+              src="images/VK.png"
+              alt=""
+              width="42"
+              height="42"
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+        </div>
+        </div>
+        <div class="footer-contacts__col footer-contacts__documents">
+          <h2 class="footer-section-title">Документы</h2>
+          <nav class="footer-documents-grid" aria-label="Правовые документы">
+            <a href="documents/politika-konfidencialnosti.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>
+            <a href="documents/polzovatelskoe-soglashenie.html" target="_blank" rel="noopener noreferrer">Пользовательское соглашение</a>
+            <a href="documents/soglasie-obrabotka-pd.html" target="_blank" rel="noopener noreferrer">Согласие на обработку ПД</a>
+            <a href="documents/publichnaya-oferta.html" target="_blank" rel="noopener noreferrer">Публичная оферта</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
